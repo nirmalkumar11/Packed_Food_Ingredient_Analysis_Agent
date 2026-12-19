@@ -1,0 +1,4 @@
+python3.11 -m venv venv   
+source venv/bin/activate 
+pip install google-adk python-dotenv ddgs
+python3 agent/agent.py  
